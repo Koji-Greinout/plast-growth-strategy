@@ -1,12 +1,12 @@
 # 株式会社プラスト 成長戦略ホームページ案
 
-このリポジトリは、株式会社プラストの新しいホームページ案です。サイトは現時点で非公開レビュー用です。GitHub Pagesによる公開はまだ有効化していません。
+静的サイトのレビュー用プロジェクトです。GitHub Pagesへのデプロイは、リポジトリの **Settings → Pages → Build and deployment → Source** で **GitHub Actions** を選択すると、mainへのpush後に自動で行われます。
 
 ## 内容
+- index.html — 日本語ランディングページ
+- styles.css — レスポンシブデザイン
+- script.js — モバイルメニュー、スクロール演出
+- .openai/hosting.json — Sites用ホスティング設定
+- .github/workflows/pages.yml — GitHub Pagesデプロイ
 
-- `index.html` — 日本語のランディングページ
-- `styles.css` — レスポンシブデザイン
-- `script.js` — モバイルメニューとスクロール演出
-- `.openai/hosting.json` — Sites用ホスティング設定
-
-ローカルでは、リポジトリのルートで `python3 -m http.server 4173` を実行し、`http://localhost:4173` を開くと確認できます。
+プロトタイプ紹介は検証用デモで、実機接続・AI連携が未実装であることをページ内に記載しています。
